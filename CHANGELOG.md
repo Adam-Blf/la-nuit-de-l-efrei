@@ -4,6 +4,10 @@ All notable changes to this project are documented here. Format: [Keep a Changel
 
 ## [Unreleased]
 
+### Security
+
+- Next.js updated to 16.5.3, with patched transitive packages. No critical or high npm advisory left.
+
 ## [0.3.0] - 2026-10-09
 
 - feat: buttons say what the visitor gets, not the gesture ("Réserver" becomes "Choisir ma place", "Réserver ma place à 14 €", "Découvrir les coulisses sur @promefrei"), full before and after list in `docs/boutons.md`
